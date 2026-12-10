@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An optional image review changed how I think about dividing up an AI workflow and deciding what to save.">
+<title>I started designing for the AI call to fail | Thejasree Naraganti</title>
+<link rel="stylesheet" href="../assets/site.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar"><a class="wordmark" href="../index.html"><span class="mark" aria-hidden="true">tn</span><span>Thejasree Naraganti</span></a><nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../projects.html">Projects</a><a href="../blog.html" aria-current="page">Blog</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main" class="wrap"><article class="post prose"><a href="../blog.html">Back to blog</a><header><time class="eyebrow" datetime="2026-12-10">December 10, 2026</time><h1>I started designing for the AI call to fail</h1><p class="lede">An optional image review changed how I think about dividing up an AI workflow and deciding what to save.</p></header><p>When I added an optional AI review to an image-analysis tool, I had to decide what would happen if the request failed halfway through someone’s work. By then, the tool could already process the image and show local results. I wanted those results to stay available even if the extra review was delayed or unavailable.</p>
+<h2>Give each step its own job</h2>
+<p>I kept the local analysis and the optional review separate. The local step could still process the image and show its findings. The review could add observations about the active preview when requested. If the API returned an error, the person could still keep working with what the tool had already processed.</p>
+<p>That also made the interface easier to explain. I could give the review its own action and status. When the review was unavailable, there was a specific thing to retry. The rest of the screen could still show useful results.</p>
+<h2>Save enough to pick up where you left off</h2>
+<p>I used SQLite to save processed data, analysis results, and context about the image. That way, I could reopen a saved scene with enough information to understand the result. A successful review could be reopened with that scene as well.</p>
+<p>For my next AI feature, I’d sketch three states before adding the API call: what someone can do before the response, what the response adds, and what still works if it fails. That gives me a concrete way to decide where the AI belongs in the workflow and what the app should keep.</p></article></main>
+<footer><div class="wrap bar"><span>Thejasree Naraganti <span class="dot">·</span> Tirupati, India</span><div class="social"><a href="https://github.com/thejasree0303">GitHub</a><a href="https://github.com/thejasree1203">GitHub (second profile)</a></div></div></footer>
+</body></html>
