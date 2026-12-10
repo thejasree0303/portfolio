@@ -60,6 +60,7 @@ figcaption { font-size: .875rem; color: var(--muted); margin-top: .7rem; text-al
 .intro { padding-top: clamp(3rem, 9vw, 7rem); margin-bottom: 2.4rem; }
 .intro h1, .post h1 { font-size: clamp(2.65rem, 7vw, 5.5rem); margin-bottom: .28em; }
 .projects, .about-grid, .contact-grid, .empty, .post { margin-bottom: clamp(3rem, 8vw, 6rem); }
+.resume-action { margin: -1.35rem 0 2.5rem; }
 .about-grid, .contact-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: start; gap: clamp(1.5rem, 6vw, 5rem); }
 .contact-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); }
 .contact-grid aside { overflow-wrap: anywhere; }
